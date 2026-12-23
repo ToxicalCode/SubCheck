@@ -221,7 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-# 5kSubdomain Worldlist and results
-wordlist.txt
+# 5kSubdomain and results
 results.txt
 *.log
